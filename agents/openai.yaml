@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Module Docs"
+  short_description: "Generate detailed module docs with source links and diagrams."
+  default_prompt: "Analyze this repository with a recursive divide-and-conquer workflow: draft a compact module map, split oversized modules into submodule docs when needed, assign each subagent only one bounded module/submodule or flow, reconcile coverage so no module is missed, and generate detailed implementation docs with source links plus an embedded Draw.io business flow diagram for every module or submodule."
