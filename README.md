@@ -77,7 +77,6 @@ The skill auto-detects the repository language and writes docs in the user's lan
 
 ## Requirements
 
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (CLI)
 - [Draw.io desktop CLI](https://github.com/jgraph/drawio-desktop) (for PNG/SVG export of diagrams)
 
 ## License
