@@ -78,6 +78,7 @@ The skill auto-detects the repository language and writes docs in the user's lan
 ## Requirements
 
 - [Draw.io desktop CLI](https://github.com/jgraph/drawio-desktop) (for PNG/SVG export of diagrams)
+- [drawio-skill](https://github.com/Agents365-ai/drawio-skill.git) (Claude Code skill for generating Draw.io diagrams)
 
 ## License
 
